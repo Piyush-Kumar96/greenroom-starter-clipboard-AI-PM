@@ -1,0 +1,221 @@
+
+======================================================================
+INFO 1 — REVENUE CONCENTRATION (gross box office, all 537 shows)
+======================================================================
+Total gross box office across 537 shows: $3,367,146
+
+--- By AGENCY (highest-paying customers) (5 distinct) ---
+ 1. Wasserman                                      $988,671    29.4%  (102 shows)
+ 2. Independent                                    $957,945    28.4%  (291 shows)
+ 3. WME                                            $606,251    18.0%  (41 shows)
+ 4. CAA                                            $516,062    15.3%  (48 shows)
+ 5. Paradigm                                       $298,217     8.9%  (55 shows)
+    Top 5 = $3,367,146 (100.0% of gross)
+    Remaining 0 = $0 (0.0%)
+
+--- By SHOW (537 distinct) ---
+ 1. show_0244 / Summer Bonanza / 2025-06-15         $22,292     0.7%  (1 shows)
+ 2. show_0227 / Pale Lake / 2024-08-06              $21,740     0.6%  (1 shows)
+ 3. show_0210 / Lemonglow / 2024-10-30              $21,288     0.6%  (1 shows)
+ 4. show_0309 / The Quiet Houses / 2024-09-08       $21,228     0.6%  (1 shows)
+ 5. show_0447 / Mariner's Wake / 2025-07-05         $20,828     0.6%  (1 shows)
+ 6. show_0251 / Jenny Hardwick / 2025-10-09         $20,549     0.6%  (1 shows)
+ 7. show_0421 / Summer Bonanza / 2024-08-22         $20,445     0.6%  (1 shows)
+ 8. show_0322 / Mariner's Wake / 2025-06-24         $20,342     0.6%  (1 shows)
+ 9. show_0363 / Coastal Spell / 2024-06-06          $20,334     0.6%  (1 shows)
+10. show_0173 / Orenda / 2025-01-09                 $20,071     0.6%  (1 shows)
+    Top 10 = $209,117 (6.2% of gross)
+    Remaining 527 = $3,158,029 (93.8%)
+
+--- By DEAL TYPE (5 distinct) ---
+ 1. vs                                           $1,673,072    49.7%  (195 shows)
+ 2. flat                                           $710,578    21.1%  (185 shows)
+ 3. percentage_of_net                              $710,141    21.1%  (109 shows)
+ 4. percentage_of_gross                            $142,248     4.2%  (18 shows)
+ 5. door                                           $131,107     3.9%  (30 shows)
+    Top 5 = $3,367,146 (100.0% of gross)
+    Remaining 0 = $0 (0.0%)
+
+--- By ARTIST (59 distinct) ---
+ 1. Pale Lake                                      $163,169     4.8%  (9 shows)
+ 2. Nevada Sundown                                 $133,265     4.0%  (11 shows)
+ 3. Jenny Hardwick                                 $120,045     3.6%  (7 shows)
+ 4. Summer Bonanza                                 $109,427     3.2%  (6 shows)
+ 5. Coastal Spell                                  $108,985     3.2%  (6 shows)
+ 6. Orenda                                         $104,173     3.1%  (6 shows)
+ 7. Telegraph Avenue                               $100,834     3.0%  (9 shows)
+ 8. Cold Comfort                                   $100,359     3.0%  (9 shows)
+ 9. Mariner's Wake                                  $99,405     3.0%  (5 shows)
+10. Courier                                         $94,144     2.8%  (9 shows)
+    Top 10 = $1,133,806 (33.7% of gross)
+    Remaining 49 = $2,233,340 (66.3%)
+
+--- By GENRE (18 distinct) ---
+ 1. indie rock                                     $721,628    21.4%  (121 shows)
+ 2. indie pop                                      $494,872    14.7%  (93 shows)
+ 3. americana                                      $406,889    12.1%  (59 shows)
+ 4. garage rock                                    $244,822     7.3%  (47 shows)
+ 5. alt country                                    $236,422     7.0%  (36 shows)
+ 6. indie folk                                     $194,597     5.8%  (34 shows)
+ 7. songwriter                                     $174,552     5.2%  (16 shows)
+ 8. shoegaze                                       $130,601     3.9%  (15 shows)
+ 9. art rock                                       $104,173     3.1%  (6 shows)
+10. soul                                           $100,834     3.0%  (9 shows)
+    Top 10 = $2,809,390 (83.4% of gross)
+    Remaining 8 = $557,756 (16.6%)
+
+======================================================================
+INFO 2 — EXPENSE APPROVAL ANALYSIS
+======================================================================
+Total expense rows: 2943  | total amount: $832,423
+
+--- Approval by CATEGORY (count approved / total, $ approved / total) ---
+sound           538/ 538 appr (100.0%)  $   $197,276/$197,276   (100.0% $ approved)
+hospitality     605/ 605 appr (100.0%)  $   $184,220/$184,220   (100.0% $ approved)
+production      537/ 537 appr (100.0%)  $   $141,991/$141,991   (100.0% $ approved)
+marketing       354/ 354 appr (100.0%)  $   $134,553/$134,553   (100.0% $ approved)
+lights          537/ 537 appr (100.0%)  $   $107,831/$107,831   (100.0% $ approved)
+backline        226/ 226 appr (100.0%)  $    $46,046/$46,046    (100.0% $ approved)
+security        146/ 146 appr (100.0%)  $    $20,506/$20,506    (100.0% $ approved)
+
+--- Approval by DEAL TYPE ---
+vs                     1076/1076 appr (100.0%)  $ approved 100.0%
+flat                   1018/1018 appr (100.0%)  $ approved 100.0%
+percentage_of_net       590/ 590 appr (100.0%)  $ approved 100.0%
+door                    161/ 161 appr (100.0%)  $ approved 100.0%
+percentage_of_gross      98/  98 appr (100.0%)  $ approved 100.0%
+
+--- Approval by DEAL TYPE x CATEGORY (rejection hotspots, >=10 rows) ---
+flat                 sound        186/186 approved (100.0%)
+flat                 lights       185/185 approved (100.0%)
+flat                 production   185/185 approved (100.0%)
+flat                 hospitality  205/205 approved (100.0%)
+flat                 marketing    124/124 approved (100.0%)
+percentage_of_net    sound        109/109 approved (100.0%)
+percentage_of_net    lights       109/109 approved (100.0%)
+percentage_of_net    production   109/109 approved (100.0%)
+percentage_of_net    hospitality  125/125 approved (100.0%)
+percentage_of_net    marketing     70/ 70 approved (100.0%)
+vs                   sound        195/195 approved (100.0%)
+vs                   lights       195/195 approved (100.0%)
+vs                   production   195/195 approved (100.0%)
+vs                   hospitality  219/219 approved (100.0%)
+vs                   security      52/ 52 approved (100.0%)
+
+--- Description keyword -> approval rate (keywords with >=8 rows) ---
+Lowest-approval keywords:
+  boost              126/126 approved (100.0%)
+  instagram          126/126 approved (100.0%)
+  spotify            113/113 approved (100.0%)
+  rental             225/225 approved (100.0%)
+  backline           225/225 approved (100.0%)
+  radio              115/115 approved (100.0%)
+  spot               115/115 approved (100.0%)
+  local              115/115 approved (100.0%)
+  overage             68/ 68 approved (100.0%)
+  hospitality         68/ 68 approved (100.0%)
+Highest-approval keywords (sample):
+  boost              126/126 approved (100.0%)
+  instagram          126/126 approved (100.0%)
+  spotify            113/113 approved (100.0%)
+  rental             225/225 approved (100.0%)
+  backline           225/225 approved (100.0%)
+  radio              115/115 approved (100.0%)
+
+======================================================================
+INFO 3 — SETTLEMENT V2 ENGINE  (all deal types)
+======================================================================
+settlements_v2 written: 537 rows
+
+Shows with recorded number: 537
+  V2 matches recorded within $1 : 389 (72.4%)
+  Within $50                    : 397 (73.9%)
+  Total |variance|              : $96,012
+  Mean |variance| per show      : $179
+
+--- Mean |variance| by deal type ---
+  door                   n= 30  mean |var|      $470  total     $14,114
+  vs                     n=195  mean |var|      $299  total     $58,284
+  percentage_of_gross    n= 18  mean |var|      $148  total      $2,665
+  percentage_of_net      n=109  mean |var|       $81  total      $8,791
+  flat                   n=185  mean |var|       $66  total     $12,159
+
+--- Top 15 absolute variances (recorded - v2) ---
+  show_0221      vs                 recorded    $12,500 v2     $8,824 var    $3,676
+  show_0016      vs                 recorded    $13,628 v2    $16,849 var   $-3,221
+  show_0152      vs                 recorded    $14,641 v2    $17,397 var   $-2,756
+  show_0191      vs                 recorded     $7,541 v2    $10,137 var   $-2,596
+  show_0363      vs                 recorded    $13,825 v2    $16,267 var   $-2,442
+  show_0462      vs                 recorded     $4,728 v2     $7,092 var   $-2,364
+  show_0066      vs                 recorded    $10,555 v2    $12,838 var   $-2,283
+  show_0503      vs                 recorded     $8,169 v2    $10,366 var   $-2,196
+  show_0047      vs                 recorded     $5,576 v2     $7,770 var   $-2,194
+  show_0207      door               recorded    $17,387 v2    $15,197 var    $2,190
+  show_0272      vs                 recorded     $7,538 v2     $5,509 var    $2,030
+  show_0296      percentage_of_gross recorded     $2,299 v2       $412 var    $1,887
+  show_0011      vs                 recorded     $4,602 v2     $6,434 var   $-1,832
+  show_0013      vs                 recorded     $2,869 v2     $4,684 var   $-1,815
+  show_0170      percentage_of_net  recorded    $12,907 v2    $11,102 var    $1,805
+
+--- Current-engine coverage gap ---
+Shows current engine CANNOT settle (not flat / %-of-gross): 334/537 (62.2%)
+Gross box office on those shows: $2,514,320 (74.7% of all gross)
+
+Coastal Spell check [show_coastal_spell_dispute]: v2=$13,005 recorded=$12,285 formula: max(guar $5,000, 80.0% x net $16,256 = $13,005)
+
+======================================================================
+INFO 4 — FREE-TEXT MINING
+======================================================================
+deal_notes_freetext populated: 537/537
+settlement notes populated   : 46/537
+settlement signoff populated : 521/537
+expense descriptions         : 648/2943
+
+--- DEAL NOTES freetext (n=537) ---
+  ambiguous deal terms                1 (0.2%)
+      e.g. "$5,000 vs 80% of net after expenses, whichever greater. Expenses capped $2,500. Hospitality cap $500. +$1,000 bonus over $25k gros"
+  recoup/marketing dispute            1 (0.2%)
+      e.g. "$5,000 vs 80% of net after expenses, whichever greater. Expenses capped $2,500. Hospitality cap $500. +$1,000 bonus over $25k gros"
+  hospitality over cap              158 (29.4%)
+      e.g. "$3,500 guarantee vs 85% of net after expenses, whichever greater. Renegotiated up from %-only deal three weeks before show — agent"
+  bonus/walkout in prose only       136 (25.3%)
+      e.g. "$1,405 guarantee vs 90% of net after expenses, whichever greater. Expenses capped $700. Hospitality cap $400. Performance bonuses "
+  expense cap confusion             259 (48.2%)
+      e.g. "$3,500 guarantee vs 85% of net after expenses, whichever greater. Renegotiated up from %-only deal three weeks before show — agent"
+  dispute / pushback                 15 (2.8%)
+      e.g. "7,138 g'tee with escalator: 70% net at base, ratchets to 80% over 80% capacity. Expenses to 3550."
+
+--- SETTLEMENT notes (n=46) ---
+  recoup/marketing dispute           18 (39.1%)
+      e.g. "Paid out per the agreed line items. TM emailed two weeks later flagging the IG boost recoup — never resolved, never re-issued. Car"
+  hospitality over cap                8 (17.4%)
+      e.g. "Hospitality $87 absorbed — over rider."
+  expense cap confusion               1 (2.2%)
+      e.g. "Disputed by WME (Daniel Hwang) on 3/18 over the $900 marketing recoup. Marcus authorized additional $720 to resolve, but the forma"
+  comps toward gross                  8 (17.4%)
+      e.g. "Comp tickets: 12. Revenue impact accepted."
+  dispute / pushback                  2 (4.3%)
+      e.g. "[Mariana, internal] TM signed off Sunday morning. His assistant emailed Monday questioning the production-overage line — that's wh"
+  venue absorbed cost                 8 (17.4%)
+      e.g. "Hospitality $87 absorbed — over rider."
+
+--- EXPENSE descriptions (n=648) ---
+  hospitality over cap               69 (10.6%)
+      e.g. "Whiskey, food run, post-show snacks"
+
+--- DATA INTEGRITY: status vs signoff/notes drift ---
+Settlements flagged disputed/voided but with positive signoff/notes: 5
+  show_0007      status=disputed  signoff="Looks good — TM. Wire to the usual account when ready."
+  show_0036      status=disputed  signoff="Looks good."
+  show_0152      status=disputed  signoff="Looks good."
+  show_0226      status=disputed  signoff="Looks good."
+  show_coastal_spell_dispute status=disputed  signoff="OK — but flag any future marketing recoup deals."
+
+--- BONUS GHOST: deal prose implies a bonus but bonuses_json empty ---
+Deals with bonus-like prose but NO bonuses_json: 18/537
+  show_0002      vs                 "$1,405 guarantee vs 90% of net after expenses, whichever greater. Expenses capped $700. Hospitality cap $400. "
+  show_0013      vs                 "1,868 g'tee vs 85% gross — no expenses come out. Simpler math, riskier for venue. Hosp $500. Performance bonus"
+  show_0022      vs                 "5,433 g'tee vs 80% of net. Expenses to 2700. Hospitality $500. Performance bonuses per the deal memo (see emai"
+  show_0064      vs                 "$792 guarantee vs 85% of net after expenses, whichever greater. Expenses capped $400. Hospitality cap $500. Pe"
+  show_0070      vs                 "$1,763 guarantee vs 70% of net after expenses, whichever greater. Expenses capped $900. Hospitality cap $300. "
+  show_0071      vs                 "1,534 g'tee vs 70% of net. Expenses to 750. Hospitality $500. Performance bonuses per the deal memo (see email"

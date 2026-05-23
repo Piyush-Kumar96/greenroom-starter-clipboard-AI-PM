@@ -1,0 +1,37 @@
+# --- Node / Next ---
+node_modules/
+.next/
+out/
+dist/
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+
+# --- OS / IDE ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Claude / agent harness ---
+.claude/
+
+# --- SQLite databases (re-seedable via npm run db:reset) ---
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# --- Internal assignment / strategy docs (NOT for public repo) ---
+ACTION_PLAN.md
+BRAINSTORM.md
+claude\ optimizer.md
+CONTEXT.md
+data_schema.md
+DEMO_TRANSCRIPT.md
+LOOM_OUTLINE.md
+MEMO_DRAFT.md
+MEMO.md
+SLIDES.md
+STRATEGY.md
+WIREFRAMES.md
